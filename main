@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cougar Parks - Rent or Post Parking Spots Near Campus</title>
+    <style>
+        /* BYU Blue & White Theme */
+        :root {
+            --byu-blue: #001E50; /* Primary BYU Blue */
+            --byu-royal: #003780; /* A slightly lighter blue for accents */
+            --byu-white: #FFFFFF;
+            --byu-yellow: #F2A900; /* A touch of gold/yellow for contrast */
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f7; /* Light off-white/gray background */
+            color: #333;
+        }
+
+        header {
+            background-color: var(--byu-blue);
+            color: var(--byu-white);
+            padding: 20px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+            border-bottom: 3px solid var(--byu-white);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        
+        header p {
+            margin-top: 5px;
+            font-size: 1.1em;
+            color: var(--byu-yellow);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            background-color: var(--byu-white);
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .hero h2 {
+            color: var(--byu-blue);
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--byu-blue);
+            color: var(--byu-white);
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: var(--byu-royal);
+        }
+        
+        .features {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .feature-card {
+            background-color: var(--byu-white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            flex: 1;
+            text-align: center;
+            border-top: 5px solid var(--byu-blue);
+        }
+
+        .feature-card h3 {
+            color: var(--byu-blue);
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        footer {
+            background-color: var(--byu-royal);
+            color: var(--byu-white);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cougar Parks</h1>
+        <p>The BYU Community Parking Solution</p>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Ditch the Dash. Card, No Cash.</h2>
+            <p>Parking near campus shouldn't be a nightmare. Cougar Parks connects students and residents, allowing local homeowners to rent out their empty driveways and unused spots to those who need them most.</p>
+            <a href="#" class="cta-button">I Need Parking! 🚗</a>
+            <a href="#" class="cta-button" style="background-color: var(--byu-yellow);">I Have a Spot to Share! 🏡</a>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>Post Your Driveway</h3>
+                <p>Simple listing process. Set your own price, availability, and rules. Earn passive income from your unused space.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Book a Spot</h3>
+                <p>Browse a map of available spots near campus. Book and pay instantly for short-term or long-term parking.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Go Blue!</h3>
+                <p>Support the local community and find convenient, affordable parking closer to your destination than any crowded lot.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Cougar Parks | Built by Cougars, for Cougars.</p>
+    </footer>
+
+</body>
+</html>
